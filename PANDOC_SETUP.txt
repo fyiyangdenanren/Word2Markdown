@@ -1,0 +1,2 @@
+下载 Pandoc Windows x86_64 ZIP：https://github.com/jgm/pandoc/releases
+解压后将 pandoc.exe 放到本目录，与 main.py、build.ps1 同级。
